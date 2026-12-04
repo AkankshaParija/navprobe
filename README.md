@@ -68,6 +68,12 @@ Key findings:
 
 More: [full numbers (summary.json)](outputs/results/summary.json) · [all figures](outputs/results/figures/) · [failure gallery](outputs/results/gallery/gallery.md) · [human audit page](outputs/audit/audit.html) · [technical explanation](docs/TECHNICAL.md) · [limitations](docs/LIMITATIONS.md) · [verification report](outputs/verification_report.json)
 
+## Why synthetic maps
+Synthetic maps make every answer exact and checkable: the code computes it, and the pixel decoder proves it
+is visible. They also allow controlled tests, such as closing one door or reversing the robot's heading, so a
+wrong answer points to a specific skill and not to noise in the image. Real hospital floor plans and SLAM maps
+are the next step ([limitations](docs/LIMITATIONS.md)).
+
 ## Six reasoning families
 | Family | Question | Reasoning tested | Why an error matters |
 |---|---|---|---|
