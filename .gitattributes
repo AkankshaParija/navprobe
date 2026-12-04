@@ -1,0 +1,3 @@
+# Everything in outputs/ is produced by the pipeline (e.g. audit.html embeds the task images),
+# so GitHub should not count it in the repository's language statistics.
+outputs/** linguist-generated
