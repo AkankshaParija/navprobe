@@ -2,6 +2,7 @@
 
 **A factory of verifiable visual-reasoning tasks on robot navigation maps.**
 Innodata AI Hackathon, Track 2 (Visual Task Factory).
+**Demo video (5 min):** https://youtu.be/vXrnP57O5gg
 
 Hospitals and warehouses are starting to use vision-language models (VLMs) as high-level planners for
 service robots: the model looks at a floor map and decides where the robot can go. NavProbe measures
